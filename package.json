@@ -1,0 +1,40 @@
+{
+  "name": "skillshield-mcp",
+  "version": "1.0.0",
+  "description": "Deterministic AI Agent & MCP security firewall server (SKILL.md, .mcp.json, prompt injection, EVM tx guard)",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "skillshield-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "security",
+    "ai-agents",
+    "prompt-injection",
+    "evm",
+    "firewall",
+    "static-analysis"
+  ],
+  "author": "Axionaut Lab",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axionaut/skillshield-mcp.git"
+  },
+  "homepage": "https://github.com/axionaut/skillshield-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/axionaut/skillshield-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  }
+}
