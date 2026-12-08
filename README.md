@@ -1,5 +1,7 @@
 # SkillShield MCP
 
+[![skillshield-mcp MCP server](https://glama.ai/mcp/servers/axionaut/skillshield-mcp/badges/card.svg)](https://glama.ai/mcp/servers/axionaut/skillshield-mcp)
+
 **Deterministic AI Agent & MCP Security Firewall (`stdio` + Streamable HTTP).**
 
 `skillshield-mcp` is a lightweight, zero-network-dependency Model Context Protocol (MCP) server that statically audits AI agent skills (`SKILL.md`), MCP server configurations (`.mcp.json` / `claude_desktop_config.json`), untrusted prompts, and pre-sign EVM transaction calldata before an agent ingests untrusted instructions or signs an on-chain transaction.
