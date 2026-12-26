@@ -85,10 +85,18 @@ https://goldrush-x402-api.goldrush-axionaut.workers.dev/mcp
 
 ## Live On-Chain Security APIs (MPP & x402)
 
-For autonomous agents that also need live on-chain token approval telemetry, GoPlus malicious-address reputation checks, and contract verification beyond static local rules, SkillShield is also available via machine-payable HTTP APIs:
+For autonomous agents that also need live on-chain token approval telemetry, GoPlus malicious-address reputation checks, and contract verification beyond static local rules, SkillShield is also available via machine-payable HTTP APIs (27 x402 routes, 8 remote MCP tools):
 
-- **MPP (Machine Payments Protocol) API:** `https://skillshield-mpp-api.goldrush-axionaut.workers.dev`
-- **x402 API & Streamable HTTP MCP:** `https://goldrush-x402-api.goldrush-axionaut.workers.dev/mcp`
+- **Interactive Web Scanner (Free, Zero Signup):** https://axionaut.github.io/GoldRush/skillshield/
+- **x402 API & Streamable HTTP MCP:** https://goldrush-x402-api.goldrush-axionaut.workers.dev/mcp
+- **OpenAPI 3.1 & Discovery:** https://goldrush-x402-api.goldrush-axionaut.workers.dev/openapi.json | https://goldrush-x402-api.goldrush-axionaut.workers.dev/.well-known/x402
+- **Glama Hosted Connector:** https://glama.ai/mcp/connectors/dev.workers.goldrush-axionaut.goldrush-x402-api/skill-shield
+- **MPP (Machine Payments Protocol) API:** https://skillshield-mpp-api.goldrush-axionaut.workers.dev
+
+## Companion Developer Tools (Axionaut Lab)
+
+- **Free Web Scanners:** [SlopScore 2026 Repo Scanner](https://axionaut.github.io/GoldRush/slopscore/) · [TokenReceipt Burn Estimator](https://axionaut.github.io/GoldRush/tokenreceipt/) · [MCP Security Leaderboard](https://axionaut.github.io/GoldRush/skillshield/leaderboard.html)
+- **Lifetime Offline Kits (25% off w/ `LAUNCH25`):** [SkillShield Pro CLI + CI Kit ($14.25)](https://axionaut.gumroad.com/l/amyws/LAUNCH25) · [SlopScore 2026 Pro Kit ($6.75)](https://axionaut.gumroad.com/l/wkkyj/LAUNCH25) · [TokenReceipt Pro MV3 Kit ($6.75)](https://axionaut.gumroad.com/l/tkuukr/LAUNCH25)
 
 ## License
 
